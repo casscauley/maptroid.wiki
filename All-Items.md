@@ -44,3 +44,17 @@
 * Level - Dust level only affects AOE, not damage.
 
 * Charged dust - Ability to charge dust. This increases damage, AOE radius, destroys level-2 dust blocks, permanently destroys level-1 dust blocks. This is also cursed, damaging max dust level until the player returns to a save point.
+
+## Boots (run/jump upgrades)
+
+* Ledge grab - press a button (direction?) to automatically pull yourself up to a ledge. This effectively increase jump height 2.5 blocks (height of player)
+
+* Hi Jump Boots - More granular than other games. Each level will only increase jump height 1 block. However, there's no reason a game can't have "level 4 hi jump boots".
+
+* Speed Booster - Grants an additional level of run and makes player do kinetic damage when colliding head on with objects. May also confer this state to the player while jumping.
+
+* "Plumber's boots" (temporary name) - Damages enemies when falling on them. 
+
+* "Plumber's hat" (temporary name) - Damages an enemy when colliding with them from below. (This and Plumber's boots are meant as alternative to the overpowered spin attack)
+
+* Lift-off - Functionally similar to SM's shinespark. However, while in lift-off, player's temperature rapidly rises, meaning that the maximum range of lift-off is MUCH shorter than shinespark. Blasting off vertically into the sky means certain death.
